@@ -4,7 +4,7 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-#define RING_BUFFER_SIZE 128
+#define RING_BUFFER_SIZE 2048
 
 typedef struct {
     uint8_t  buffer[RING_BUFFER_SIZE];
